@@ -1,0 +1,4 @@
+Welcome to the Flex2B Documentation wiki!
+
+In this section we would like to describe the controls that are used in the Cloud/Touch application. 
+
