@@ -1,1 +1,1 @@
-Welcome to the Flex2BDocumentation wiki!
+Welcome to the Flex2B Documentation wiki!
