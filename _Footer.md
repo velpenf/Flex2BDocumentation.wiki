@@ -1,0 +1,2 @@
+Flex2B is a solution for the Fresh Produce Sector including agriculture, quality and logistics operations, available for Win, Web, Cloud and TouchAware environments.
+For more information, you can mail to frank{at}vandervelpenDOTcom
